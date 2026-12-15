@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-08T01:04:19.076106+00:00",
+  "generated": "2026-12-15T09:18:27.777818+00:00",
   "current_year": 2025,
   "window_years": 20,
-  "current_temp": 1.071,
-  "current_temp_2yr": 1.459,
-  "warming_per_decade": 0.2076,
-  "stderr_per_decade": 0.017,
-  "r_squared": 0.873,
+  "current_temp": 1.075,
+  "current_temp_2yr": 1.46,
+  "warming_per_decade": 0.2082,
+  "stderr_per_decade": 0.0168,
+  "r_squared": 0.874,
   "current_co2": 426.7,
   "co2_rate_per_year": 2.49,
-  "co2_temp_corr": 0.96,
+  "co2_temp_corr": 0.961,
   "ice_rate_per_decade": -0.756,
   "ice_free_year_extrapolated": 2067,
   "n_total": 16,
@@ -20,5 +20,5 @@
   "n_sims": 20000,
   "n_core_risk_this_century": 3,
   "soonest_element": "Low-latitude Coral Reefs",
-  "soonest_median_year": 2046
+  "soonest_median_year": 2045
 }

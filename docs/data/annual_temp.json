@@ -1,17 +1,17 @@
 [
   {
     "year":1880,
-    "anomaly_C":0.05,
+    "anomaly_C":0.056,
     "rolling_10yr":null
   },
   {
     "year":1881,
-    "anomaly_C":0.137,
+    "anomaly_C":0.138,
     "rolling_10yr":null
   },
   {
     "year":1882,
-    "anomaly_C":0.11,
+    "anomaly_C":0.113,
     "rolling_10yr":null
   },
   {
@@ -21,693 +21,693 @@
   },
   {
     "year":1884,
-    "anomaly_C":-0.06,
+    "anomaly_C":-0.058,
     "rolling_10yr":null
   },
   {
     "year":1885,
-    "anomaly_C":-0.11,
-    "rolling_10yr":0.012
+    "anomaly_C":-0.108,
+    "rolling_10yr":0.013
   },
   {
     "year":1886,
     "anomaly_C":-0.088,
-    "rolling_10yr":-0.006
+    "rolling_10yr":-0.005
   },
   {
     "year":1887,
-    "anomaly_C":-0.139,
-    "rolling_10yr":-0.02
+    "anomaly_C":-0.137,
+    "rolling_10yr":-0.019
   },
   {
     "year":1888,
     "anomaly_C":0.048,
-    "rolling_10yr":-0.035
+    "rolling_10yr":-0.036
   },
   {
     "year":1889,
     "anomaly_C":0.118,
-    "rolling_10yr":-0.049
+    "rolling_10yr":-0.05
   },
   {
     "year":1890,
-    "anomaly_C":-0.13,
-    "rolling_10yr":-0.051
+    "anomaly_C":-0.131,
+    "rolling_10yr":-0.052
   },
   {
     "year":1891,
-    "anomaly_C":0.003,
-    "rolling_10yr":-0.04
+    "anomaly_C":-0.001,
+    "rolling_10yr":-0.041
   },
   {
     "year":1892,
-    "anomaly_C":-0.046,
-    "rolling_10yr":-0.02
+    "anomaly_C":-0.05,
+    "rolling_10yr":-0.021
   },
   {
     "year":1893,
-    "anomaly_C":-0.087,
-    "rolling_10yr":0.005
+    "anomaly_C":-0.088,
+    "rolling_10yr":0.004
   },
   {
     "year":1894,
     "anomaly_C":-0.08,
-    "rolling_10yr":-0.005
+    "rolling_10yr":-0.006
   },
   {
     "year":1895,
-    "anomaly_C":-0.001,
-    "rolling_10yr":-0.012
+    "anomaly_C":-0.002,
+    "rolling_10yr":-0.013
   },
   {
     "year":1896,
-    "anomaly_C":0.113,
-    "rolling_10yr":0.016
+    "anomaly_C":0.111,
+    "rolling_10yr":0.014
   },
   {
     "year":1897,
-    "anomaly_C":0.115,
-    "rolling_10yr":0.022
+    "anomaly_C":0.113,
+    "rolling_10yr":0.021
   },
   {
     "year":1898,
     "anomaly_C":-0.052,
-    "rolling_10yr":0.021
+    "rolling_10yr":0.02
   },
   {
     "year":1899,
     "anomaly_C":0.047,
-    "rolling_10yr":0.015
+    "rolling_10yr":0.014
   },
   {
     "year":1900,
-    "anomaly_C":0.145,
-    "rolling_10yr":-0.001
+    "anomaly_C":0.141,
+    "rolling_10yr":-0.003
   },
   {
     "year":1901,
     "anomaly_C":0.068,
-    "rolling_10yr":-0.005
+    "rolling_10yr":-0.006
   },
   {
     "year":1902,
-    "anomaly_C":-0.057,
-    "rolling_10yr":-0.015
+    "anomaly_C":-0.058,
+    "rolling_10yr":-0.016
   },
   {
     "year":1903,
-    "anomaly_C":-0.147,
-    "rolling_10yr":-0.042
+    "anomaly_C":-0.148,
+    "rolling_10yr":-0.043
   },
   {
     "year":1904,
-    "anomaly_C":-0.246,
+    "anomaly_C":-0.244,
     "rolling_10yr":-0.057
   },
   {
     "year":1905,
-    "anomaly_C":-0.033,
-    "rolling_10yr":-0.087
+    "anomaly_C":-0.034,
+    "rolling_10yr":-0.088
   },
   {
     "year":1906,
-    "anomaly_C":0.008,
-    "rolling_10yr":-0.123
+    "anomaly_C":0.009,
+    "rolling_10yr":-0.122
   },
   {
     "year":1907,
-    "anomaly_C":-0.157,
+    "anomaly_C":-0.158,
     "rolling_10yr":-0.151
   },
   {
     "year":1908,
-    "anomaly_C":-0.196,
-    "rolling_10yr":-0.16
+    "anomaly_C":-0.194,
+    "rolling_10yr":-0.159
   },
   {
     "year":1909,
-    "anomaly_C":-0.258,
-    "rolling_10yr":-0.157
+    "anomaly_C":-0.255,
+    "rolling_10yr":-0.156
   },
   {
     "year":1910,
-    "anomaly_C":-0.209,
+    "anomaly_C":-0.206,
     "rolling_10yr":-0.125
   },
   {
     "year":1911,
-    "anomaly_C":-0.218,
+    "anomaly_C":-0.217,
     "rolling_10yr":-0.113
   },
   {
     "year":1912,
-    "anomaly_C":-0.141,
-    "rolling_10yr":-0.128
+    "anomaly_C":-0.138,
+    "rolling_10yr":-0.127
   },
   {
     "year":1913,
-    "anomaly_C":-0.12,
+    "anomaly_C":-0.123,
     "rolling_10yr":-0.135
   },
   {
     "year":1914,
-    "anomaly_C":0.072,
+    "anomaly_C":0.066,
     "rolling_10yr":-0.123
   },
   {
     "year":1915,
-    "anomaly_C":0.088,
-    "rolling_10yr":-0.103
+    "anomaly_C":0.085,
+    "rolling_10yr":-0.102
   },
   {
     "year":1916,
-    "anomaly_C":-0.136,
+    "anomaly_C":-0.134,
     "rolling_10yr":-0.086
   },
   {
     "year":1917,
-    "anomaly_C":-0.233,
-    "rolling_10yr":-0.061
+    "anomaly_C":-0.231,
+    "rolling_10yr":-0.06
   },
   {
     "year":1918,
-    "anomaly_C":-0.075,
-    "rolling_10yr":-0.053
+    "anomaly_C":-0.073,
+    "rolling_10yr":-0.052
   },
   {
     "year":1919,
-    "anomaly_C":-0.053,
-    "rolling_10yr":-0.045
+    "anomaly_C":-0.049,
+    "rolling_10yr":-0.044
   },
   {
     "year":1920,
-    "anomaly_C":-0.046,
-    "rolling_10yr":-0.057
+    "anomaly_C":-0.043,
+    "rolling_10yr":-0.055
   },
   {
     "year":1921,
-    "anomaly_C":0.037,
-    "rolling_10yr":-0.065
+    "anomaly_C":0.038,
+    "rolling_10yr":-0.063
   },
   {
     "year":1922,
-    "anomaly_C":-0.059,
-    "rolling_10yr":-0.04
+    "anomaly_C":-0.058,
+    "rolling_10yr":-0.038
   },
   {
     "year":1923,
-    "anomaly_C":-0.043,
-    "rolling_10yr":-0.016
-  },
-  {
-    "year":1924,
-    "anomaly_C":-0.046,
-    "rolling_10yr":-0.006
-  },
-  {
-    "year":1925,
-    "anomaly_C":0.003,
+    "anomaly_C":-0.04,
     "rolling_10yr":-0.014
   },
   {
+    "year":1924,
+    "anomaly_C":-0.043,
+    "rolling_10yr":-0.004
+  },
+  {
+    "year":1925,
+    "anomaly_C":0.004,
+    "rolling_10yr":-0.012
+  },
+  {
     "year":1926,
-    "anomaly_C":0.117,
-    "rolling_10yr":-0.003
+    "anomaly_C":0.118,
+    "rolling_10yr":-0.001
   },
   {
     "year":1927,
-    "anomaly_C":0.005,
-    "rolling_10yr":0.006
+    "anomaly_C":0.007,
+    "rolling_10yr":0.008
   },
   {
     "year":1928,
-    "anomaly_C":0.023,
-    "rolling_10yr":0.019
+    "anomaly_C":0.025,
+    "rolling_10yr":0.021
   },
   {
     "year":1929,
-    "anomaly_C":-0.135,
-    "rolling_10yr":0.017
+    "anomaly_C":-0.133,
+    "rolling_10yr":0.019
   },
   {
     "year":1930,
-    "anomaly_C":0.068,
-    "rolling_10yr":0.031
-  },
-  {
-    "year":1931,
-    "anomaly_C":0.13,
+    "anomaly_C":0.069,
     "rolling_10yr":0.033
   },
   {
+    "year":1931,
+    "anomaly_C":0.135,
+    "rolling_10yr":0.036
+  },
+  {
     "year":1932,
-    "anomaly_C":0.065,
-    "rolling_10yr":0.029
+    "anomaly_C":0.068,
+    "rolling_10yr":0.032
   },
   {
     "year":1933,
-    "anomaly_C":-0.062,
-    "rolling_10yr":0.048
+    "anomaly_C":-0.059,
+    "rolling_10yr":0.05
   },
   {
     "year":1934,
-    "anomaly_C":0.099,
-    "rolling_10yr":0.068
+    "anomaly_C":0.101,
+    "rolling_10yr":0.07
   },
   {
     "year":1935,
-    "anomaly_C":0.024,
-    "rolling_10yr":0.102
+    "anomaly_C":0.027,
+    "rolling_10yr":0.104
   },
   {
     "year":1936,
-    "anomaly_C":0.075,
-    "rolling_10yr":0.13
+    "anomaly_C":0.076,
+    "rolling_10yr":0.132
   },
   {
     "year":1937,
-    "anomaly_C":0.193,
-    "rolling_10yr":0.158
+    "anomaly_C":0.196,
+    "rolling_10yr":0.16
   },
   {
     "year":1938,
-    "anomaly_C":0.222,
-    "rolling_10yr":0.18
+    "anomaly_C":0.224,
+    "rolling_10yr":0.182
   },
   {
     "year":1939,
-    "anomaly_C":0.203,
-    "rolling_10yr":0.217
+    "anomaly_C":0.207,
+    "rolling_10yr":0.219
   },
   {
     "year":1940,
     "anomaly_C":0.348,
-    "rolling_10yr":0.25
+    "rolling_10yr":0.252
   },
   {
     "year":1941,
-    "anomaly_C":0.408,
-    "rolling_10yr":0.28
+    "anomaly_C":0.409,
+    "rolling_10yr":0.281
   },
   {
     "year":1942,
     "anomaly_C":0.288,
-    "rolling_10yr":0.288
+    "rolling_10yr":0.289
   },
   {
     "year":1943,
     "anomaly_C":0.313,
-    "rolling_10yr":0.288
+    "rolling_10yr":0.289
   },
   {
     "year":1944,
     "anomaly_C":0.429,
-    "rolling_10yr":0.278
+    "rolling_10yr":0.279
   },
   {
     "year":1945,
-    "anomaly_C":0.32,
-    "rolling_10yr":0.269
+    "anomaly_C":0.321,
+    "rolling_10yr":0.27
   },
   {
     "year":1946,
     "anomaly_C":0.154,
-    "rolling_10yr":0.239
+    "rolling_10yr":0.24
   },
   {
     "year":1947,
-    "anomaly_C":0.197,
-    "rolling_10yr":0.214
+    "anomaly_C":0.198,
+    "rolling_10yr":0.215
   },
   {
     "year":1948,
-    "anomaly_C":0.118,
-    "rolling_10yr":0.209
+    "anomaly_C":0.12,
+    "rolling_10yr":0.21
   },
   {
     "year":1949,
     "anomaly_C":0.116,
-    "rolling_10yr":0.208
+    "rolling_10yr":0.209
   },
   {
     "year":1950,
-    "anomaly_C":0.05,
+    "anomaly_C":0.052,
     "rolling_10yr":0.175
   },
   {
     "year":1951,
-    "anomaly_C":0.155,
-    "rolling_10yr":0.151
+    "anomaly_C":0.156,
+    "rolling_10yr":0.152
   },
   {
     "year":1952,
-    "anomaly_C":0.235,
-    "rolling_10yr":0.139
+    "anomaly_C":0.237,
+    "rolling_10yr":0.14
   },
   {
     "year":1953,
-    "anomaly_C":0.307,
-    "rolling_10yr":0.147
+    "anomaly_C":0.306,
+    "rolling_10yr":0.148
   },
   {
     "year":1954,
     "anomaly_C":0.093,
-    "rolling_10yr":0.163
+    "rolling_10yr":0.164
   },
   {
     "year":1955,
-    "anomaly_C":0.085,
-    "rolling_10yr":0.177
+    "anomaly_C":0.087,
+    "rolling_10yr":0.178
   },
   {
     "year":1956,
-    "anomaly_C":0.035,
-    "rolling_10yr":0.192
-  },
-  {
-    "year":1957,
-    "anomaly_C":0.273,
-    "rolling_10yr":0.205
-  },
-  {
-    "year":1958,
-    "anomaly_C":0.285,
-    "rolling_10yr":0.207
-  },
-  {
-    "year":1959,
-    "anomaly_C":0.255,
-    "rolling_10yr":0.204
-  },
-  {
-    "year":1960,
-    "anomaly_C":0.2,
-    "rolling_10yr":0.197
-  },
-  {
-    "year":1961,
-    "anomaly_C":0.281,
-    "rolling_10yr":0.201
-  },
-  {
-    "year":1962,
-    "anomaly_C":0.256,
-    "rolling_10yr":0.214
-  },
-  {
-    "year":1963,
-    "anomaly_C":0.278,
-    "rolling_10yr":0.207
-  },
-  {
-    "year":1964,
-    "anomaly_C":0.026,
+    "anomaly_C":0.037,
     "rolling_10yr":0.193
   },
   {
-    "year":1965,
-    "anomaly_C":0.118,
-    "rolling_10yr":0.195
+    "year":1957,
+    "anomaly_C":0.274,
+    "rolling_10yr":0.206
   },
   {
-    "year":1966,
-    "anomaly_C":0.168,
-    "rolling_10yr":0.2
-  },
-  {
-    "year":1967,
-    "anomaly_C":0.201,
-    "rolling_10yr":0.187
-  },
-  {
-    "year":1968,
-    "anomaly_C":0.142,
-    "rolling_10yr":0.184
-  },
-  {
-    "year":1969,
-    "anomaly_C":0.278,
-    "rolling_10yr":0.195
-  },
-  {
-    "year":1970,
-    "anomaly_C":0.253,
+    "year":1958,
+    "anomaly_C":0.286,
     "rolling_10yr":0.208
   },
   {
+    "year":1959,
+    "anomaly_C":0.257,
+    "rolling_10yr":0.206
+  },
+  {
+    "year":1960,
+    "anomaly_C":0.202,
+    "rolling_10yr":0.199
+  },
+  {
+    "year":1961,
+    "anomaly_C":0.283,
+    "rolling_10yr":0.202
+  },
+  {
+    "year":1962,
+    "anomaly_C":0.257,
+    "rolling_10yr":0.216
+  },
+  {
+    "year":1963,
+    "anomaly_C":0.28,
+    "rolling_10yr":0.209
+  },
+  {
+    "year":1964,
+    "anomaly_C":0.027,
+    "rolling_10yr":0.194
+  },
+  {
+    "year":1965,
+    "anomaly_C":0.12,
+    "rolling_10yr":0.196
+  },
+  {
+    "year":1966,
+    "anomaly_C":0.17,
+    "rolling_10yr":0.202
+  },
+  {
+    "year":1967,
+    "anomaly_C":0.203,
+    "rolling_10yr":0.188
+  },
+  {
+    "year":1968,
+    "anomaly_C":0.143,
+    "rolling_10yr":0.186
+  },
+  {
+    "year":1969,
+    "anomaly_C":0.279,
+    "rolling_10yr":0.196
+  },
+  {
+    "year":1970,
+    "anomaly_C":0.255,
+    "rolling_10yr":0.209
+  },
+  {
     "year":1971,
-    "anomaly_C":0.145,
-    "rolling_10yr":0.217
+    "anomaly_C":0.146,
+    "rolling_10yr":0.219
   },
   {
     "year":1972,
-    "anomaly_C":0.233,
-    "rolling_10yr":0.213
+    "anomaly_C":0.234,
+    "rolling_10yr":0.215
   },
   {
     "year":1973,
-    "anomaly_C":0.386,
-    "rolling_10yr":0.234
+    "anomaly_C":0.387,
+    "rolling_10yr":0.235
   },
   {
     "year":1974,
-    "anomaly_C":0.154,
-    "rolling_10yr":0.249
+    "anomaly_C":0.156,
+    "rolling_10yr":0.25
   },
   {
     "year":1975,
-    "anomaly_C":0.212,
-    "rolling_10yr":0.26
+    "anomaly_C":0.214,
+    "rolling_10yr":0.261
   },
   {
     "year":1976,
-    "anomaly_C":0.128,
-    "rolling_10yr":0.283
+    "anomaly_C":0.13,
+    "rolling_10yr":0.284
   },
   {
     "year":1977,
-    "anomaly_C":0.403,
-    "rolling_10yr":0.323
+    "anomaly_C":0.406,
+    "rolling_10yr":0.324
   },
   {
     "year":1978,
-    "anomaly_C":0.292,
-    "rolling_10yr":0.336
+    "anomaly_C":0.293,
+    "rolling_10yr":0.337
   },
   {
     "year":1979,
-    "anomaly_C":0.389,
-    "rolling_10yr":0.351
+    "anomaly_C":0.391,
+    "rolling_10yr":0.353
   },
   {
     "year":1980,
-    "anomaly_C":0.482,
-    "rolling_10yr":0.374
+    "anomaly_C":0.483,
+    "rolling_10yr":0.375
   },
   {
     "year":1981,
-    "anomaly_C":0.547,
-    "rolling_10yr":0.387
+    "anomaly_C":0.548,
+    "rolling_10yr":0.388
   },
   {
     "year":1982,
-    "anomaly_C":0.364,
-    "rolling_10yr":0.415
+    "anomaly_C":0.366,
+    "rolling_10yr":0.416
   },
   {
     "year":1983,
-    "anomaly_C":0.54,
-    "rolling_10yr":0.429
+    "anomaly_C":0.542,
+    "rolling_10yr":0.43
   },
   {
     "year":1984,
-    "anomaly_C":0.38,
-    "rolling_10yr":0.461
+    "anomaly_C":0.382,
+    "rolling_10yr":0.462
   },
   {
     "year":1985,
-    "anomaly_C":0.343,
-    "rolling_10yr":0.472
+    "anomaly_C":0.344,
+    "rolling_10yr":0.473
   },
   {
     "year":1986,
-    "anomaly_C":0.405,
-    "rolling_10yr":0.491
+    "anomaly_C":0.406,
+    "rolling_10yr":0.492
   },
   {
     "year":1987,
-    "anomaly_C":0.547,
+    "anomaly_C":0.546,
     "rolling_10yr":0.5
   },
   {
     "year":1988,
-    "anomaly_C":0.613,
-    "rolling_10yr":0.508
+    "anomaly_C":0.614,
+    "rolling_10yr":0.509
   },
   {
     "year":1989,
-    "anomaly_C":0.498,
+    "anomaly_C":0.5,
     "rolling_10yr":0.5
   },
   {
     "year":1990,
-    "anomaly_C":0.673,
-    "rolling_10yr":0.515
+    "anomaly_C":0.674,
+    "rolling_10yr":0.516
   },
   {
     "year":1991,
     "anomaly_C":0.632,
-    "rolling_10yr":0.548
+    "rolling_10yr":0.549
   },
   {
     "year":1992,
-    "anomaly_C":0.448,
-    "rolling_10yr":0.563
+    "anomaly_C":0.449,
+    "rolling_10yr":0.564
   },
   {
     "year":1993,
     "anomaly_C":0.456,
-    "rolling_10yr":0.577
+    "rolling_10yr":0.579
   },
   {
     "year":1994,
-    "anomaly_C":0.538,
-    "rolling_10yr":0.6
+    "anomaly_C":0.54,
+    "rolling_10yr":0.601
   },
   {
     "year":1995,
-    "anomaly_C":0.67,
-    "rolling_10yr":0.61
+    "anomaly_C":0.672,
+    "rolling_10yr":0.612
   },
   {
     "year":1996,
-    "anomaly_C":0.558,
-    "rolling_10yr":0.605
+    "anomaly_C":0.561,
+    "rolling_10yr":0.607
   },
   {
     "year":1997,
-    "anomaly_C":0.69,
-    "rolling_10yr":0.617
+    "anomaly_C":0.692,
+    "rolling_10yr":0.62
   },
   {
     "year":1998,
-    "anomaly_C":0.833,
-    "rolling_10yr":0.658
+    "anomaly_C":0.835,
+    "rolling_10yr":0.661
   },
   {
     "year":1999,
-    "anomaly_C":0.607,
-    "rolling_10yr":0.696
+    "anomaly_C":0.61,
+    "rolling_10yr":0.699
   },
   {
     "year":2000,
-    "anomaly_C":0.618,
-    "rolling_10yr":0.719
+    "anomaly_C":0.622,
+    "rolling_10yr":0.722
   },
   {
     "year":2001,
-    "anomaly_C":0.757,
-    "rolling_10yr":0.742
+    "anomaly_C":0.762,
+    "rolling_10yr":0.745
   },
   {
     "year":2002,
-    "anomaly_C":0.854,
-    "rolling_10yr":0.773
+    "anomaly_C":0.858,
+    "rolling_10yr":0.776
   },
   {
     "year":2003,
-    "anomaly_C":0.841,
-    "rolling_10yr":0.793
+    "anomaly_C":0.843,
+    "rolling_10yr":0.796
   },
   {
     "year":2004,
-    "anomaly_C":0.759,
-    "rolling_10yr":0.786
+    "anomaly_C":0.762,
+    "rolling_10yr":0.79
   },
   {
     "year":2005,
-    "anomaly_C":0.903,
-    "rolling_10yr":0.814
+    "anomaly_C":0.908,
+    "rolling_10yr":0.818
   },
   {
     "year":2006,
-    "anomaly_C":0.867,
-    "rolling_10yr":0.847
+    "anomaly_C":0.871,
+    "rolling_10yr":0.851
   },
   {
     "year":2007,
-    "anomaly_C":0.889,
-    "rolling_10yr":0.854
+    "anomaly_C":0.894,
+    "rolling_10yr":0.858
   },
   {
     "year":2008,
-    "anomaly_C":0.768,
-    "rolling_10yr":0.856
+    "anomaly_C":0.772,
+    "rolling_10yr":0.86
   },
   {
     "year":2009,
-    "anomaly_C":0.881,
-    "rolling_10yr":0.862
+    "anomaly_C":0.886,
+    "rolling_10yr":0.866
   },
   {
     "year":2010,
-    "anomaly_C":0.948,
-    "rolling_10yr":0.883
+    "anomaly_C":0.953,
+    "rolling_10yr":0.888
   },
   {
     "year":2011,
-    "anomaly_C":0.833,
-    "rolling_10yr":0.905
+    "anomaly_C":0.837,
+    "rolling_10yr":0.91
   },
   {
     "year":2012,
-    "anomaly_C":0.87,
-    "rolling_10yr":0.942
+    "anomaly_C":0.875,
+    "rolling_10yr":0.946
   },
   {
     "year":2013,
-    "anomaly_C":0.899,
-    "rolling_10yr":0.967
+    "anomaly_C":0.905,
+    "rolling_10yr":0.971
   },
   {
     "year":2014,
-    "anomaly_C":0.972,
-    "rolling_10yr":0.997
+    "anomaly_C":0.977,
+    "rolling_10yr":1.002
   },
   {
     "year":2015,
-    "anomaly_C":1.12,
-    "rolling_10yr":1.029
+    "anomaly_C":1.125,
+    "rolling_10yr":1.034
   },
   {
     "year":2016,
-    "anomaly_C":1.236,
-    "rolling_10yr":1.057
+    "anomaly_C":1.24,
+    "rolling_10yr":1.062
   },
   {
     "year":2017,
-    "anomaly_C":1.138,
-    "rolling_10yr":1.081
+    "anomaly_C":1.142,
+    "rolling_10yr":1.086
   },
   {
     "year":2018,
-    "anomaly_C":1.073,
-    "rolling_10yr":1.106
+    "anomaly_C":1.078,
+    "rolling_10yr":1.11
   },
   {
     "year":2019,
-    "anomaly_C":1.203,
-    "rolling_10yr":1.155
+    "anomaly_C":1.206,
+    "rolling_10yr":1.159
   },
   {
     "year":2020,
-    "anomaly_C":1.23,
-    "rolling_10yr":1.209
+    "anomaly_C":1.234,
+    "rolling_10yr":1.212
   },
   {
     "year":2021,
-    "anomaly_C":1.072,
-    "rolling_10yr":1.238
+    "anomaly_C":1.075,
+    "rolling_10yr":1.241
   },
   {
     "year":2022,
@@ -716,17 +716,17 @@
   },
   {
     "year":2023,
-    "anomaly_C":1.394,
+    "anomaly_C":1.395,
     "rolling_10yr":null
   },
   {
     "year":2024,
-    "anomaly_C":1.507,
+    "anomaly_C":1.508,
     "rolling_10yr":null
   },
   {
     "year":2025,
-    "anomaly_C":1.411,
+    "anomaly_C":1.412,
     "rolling_10yr":null
   }
 ]

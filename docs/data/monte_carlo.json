@@ -3,17 +3,17 @@
     "name":"Boreal Permafrost (abrupt thaw)",
     "code":"PFAT",
     "category":"Regional impact",
-    "p_already":0.007,
-    "p_2050":0.514,
+    "p_already":0.008,
+    "p_2050":0.52,
     "p_2100":1.0,
-    "median_year":2050
+    "median_year":2049
   },
   {
     "name":"Barents Sea Ice",
     "code":"BARI",
     "category":"Regional impact",
     "p_already":0.0,
-    "p_2050":0.44,
+    "p_2050":0.476,
     "p_2100":1.0,
     "median_year":2050
   },
@@ -21,18 +21,18 @@
     "name":"Low-latitude Coral Reefs",
     "code":"REEF",
     "category":"Regional impact",
-    "p_already":0.01,
-    "p_2050":0.659,
+    "p_already":0.011,
+    "p_2050":0.668,
     "p_2100":1.0,
-    "median_year":2046
+    "median_year":2045
   },
   {
     "name":"Greenland Ice Sheet",
     "code":"GrIS",
     "category":"Global core",
-    "p_already":0.048,
-    "p_2050":0.399,
-    "p_2100":0.953,
+    "p_already":0.049,
+    "p_2050":0.403,
+    "p_2100":0.955,
     "median_year":2056
   },
   {
@@ -40,8 +40,8 @@
     "code":"WAIS",
     "category":"Global core",
     "p_already":0.006,
-    "p_2050":0.334,
-    "p_2100":0.946,
+    "p_2050":0.339,
+    "p_2100":0.949,
     "median_year":2059
   },
   {
@@ -49,8 +49,8 @@
     "code":"GLCR",
     "category":"Regional impact",
     "p_already":0.0,
-    "p_2050":0.012,
-    "p_2100":0.897,
+    "p_2050":0.013,
+    "p_2100":0.901,
     "median_year":2076
   },
   {
@@ -58,8 +58,8 @@
     "code":"LABC",
     "category":"Global core",
     "p_already":0.0,
-    "p_2050":0.13,
-    "p_2100":0.743,
+    "p_2050":0.133,
+    "p_2100":0.747,
     "median_year":2077
   },
   {
@@ -68,16 +68,16 @@
     "category":"Regional impact",
     "p_already":0.0,
     "p_2050":0.0,
-    "p_2100":0.344,
-    "median_year":2107
+    "p_2100":0.351,
+    "median_year":2106
   },
   {
     "name":"Boreal Forest (dieback)",
     "code":"BORF",
     "category":"Regional impact",
     "p_already":0.0,
-    "p_2050":0.004,
-    "p_2100":0.161,
+    "p_2050":0.005,
+    "p_2100":0.163,
     "median_year":2144
   },
   {
@@ -86,7 +86,7 @@
     "category":"Global core",
     "p_already":0.0,
     "p_2050":0.0,
-    "p_2100":0.103,
+    "p_2100":0.106,
     "median_year":2144
   },
   {
@@ -95,8 +95,8 @@
     "category":"Regional impact",
     "p_already":0.0,
     "p_2050":0.0,
-    "p_2100":0.09,
-    "median_year":2176
+    "p_2100":0.092,
+    "median_year":2175
   },
   {
     "name":"AMOC Collapse",
@@ -104,8 +104,8 @@
     "category":"Global core",
     "p_already":0.0,
     "p_2050":0.002,
-    "p_2100":0.087,
-    "median_year":2184
+    "p_2100":0.089,
+    "median_year":2183
   },
   {
     "name":"Amazon Rainforest",
@@ -113,8 +113,8 @@
     "category":"Global core",
     "p_already":0.0,
     "p_2050":0.0,
-    "p_2100":0.07,
-    "median_year":2155
+    "p_2100":0.072,
+    "median_year":2154
   },
   {
     "name":"Boreal Permafrost",
